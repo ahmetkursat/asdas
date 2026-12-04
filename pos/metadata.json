@@ -1,0 +1,6 @@
+{
+  "name": "ÇeyizPusula — 2026 Bağımsız Çeyiz ve Beyaz Eşya Rehberi",
+  "description": "Çeyiz alışverişi yapacak çiftler için bağımsız, veri odaklı beyaz eşya, ankastre ve televizyon rehberi. Özellik analizleri, karşılaştırmalar ve interaktif hesaplayıcılar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
